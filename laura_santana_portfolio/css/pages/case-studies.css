@@ -1,0 +1,44 @@
+.case-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.case-card:nth-child(odd) {
+  --tilt: -1deg;
+}
+
+.case-card:nth-child(even) {
+  --tilt: 1deg;
+}
+
+.case-image {
+  height: 340px;
+  background: var(--lavender);
+}
+
+.case-image::after {
+  content: '✳';
+  position: absolute;
+  right: 16px;
+  top: 6px;
+  font-size: 2.6rem;
+  color: var(--orange);
+}
+
+.case-card .card-description {
+  max-width: 580px;
+}
+
+.case-card .card-link {
+  display: inline-block;
+  margin: 4px 0 6px;
+}
+
+@media (max-width: 720px) {
+  .case-grid {
+    grid-template-columns: 1fr;
+  }
+  .case-image {
+    height: 240px;
+  }
+}

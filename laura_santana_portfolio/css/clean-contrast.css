@@ -1,0 +1,335 @@
+/* =========================================================
+   SIN BORDES NEGROS NI MARCOS DE COLOR + ALTO CONTRASTE
+   ========================================================= */
+:root {
+  /* Fondos más definidos para contrastar tarjetas blancas sin bordes */
+  --cream: #F3E9D0;
+  --paper: #FFFFFF;
+  --yellow: #FAD582;
+  --yellow-soft: #FDE9B8;
+  --green-soft: #C9DF9A;
+  --lavender-soft: #D6D4F2;
+  --lavender: #B8B5E0;
+
+  /* Sin bordes negros ni sombras sólidas tipo marco */
+  --border-ink: 0 solid transparent;
+  --shadow: 0 14px 34px rgba(34, 31, 59, 0.11), 0 3px 8px rgba(34, 31, 59, 0.05);
+  --shadow-lg: 0 22px 46px rgba(34, 31, 59, 0.15), 0 6px 14px rgba(34, 31, 59, 0.07);
+  --shadow-sm: 0 6px 16px rgba(34, 31, 59, 0.10);
+}
+
+/* Quitar marcos de colores apilados detrás del Hero y del teléfono */
+.hero-stack::before,
+.hero-stack::after,
+.phone-backdrop-card {
+  display: none !important;
+}
+
+/* Quitar bordes negros y líneas de marco en header, bandas y footer */
+.site-header,
+.marquee-band,
+.checker-bar,
+.contact-strip,
+.site-footer,
+.site-footer a,
+.brand-mark,
+.nav-links a,
+.menu-toggle,
+.hero-halftone-blob {
+  border: none !important;
+}
+
+.site-header {
+  box-shadow: 0 8px 24px rgba(34, 31, 59, 0.18);
+}
+
+.brand-mark,
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18) !important;
+}
+
+.site-footer a {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Tarjetas, paneles y bloques principales: sin borde negro, con contraste por color y sombra suave */
+.page-intro,
+.paper-card,
+.hero-note,
+.hero-photo-frame,
+.project-card,
+.case-card,
+.wire-card,
+.gallery-card,
+.portrait-card,
+.about-copy,
+.info-card,
+.contact-paper,
+.social-list a,
+.case-hero,
+.case-cover,
+.case-section,
+.case-next,
+.modal-panel {
+  border: none !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.page-intro,
+.paper-card,
+.hero-note,
+.project-card,
+.case-card,
+.wire-card,
+.gallery-card,
+.portrait-card,
+.about-copy,
+.info-card,
+.social-list a,
+.case-section {
+  background-color: var(--paper);
+}
+
+/* Contraste interno para elementos anidados dentro de tarjetas blancas */
+.hero-photo-frame {
+  background-color: #F6EFE0;
+  box-shadow: 0 12px 26px rgba(34, 31, 59, 0.12) !important;
+}
+
+.hero-photo-slot,
+.project-image,
+.case-image,
+.wire-thumb,
+.carousel,
+.portrait-placeholder,
+.case-gallery img {
+  border: none !important;
+}
+
+.hero-photo-slot,
+.portrait-placeholder {
+  background-color: var(--lavender-soft);
+}
+
+/* Barra wireframe de proyectos con contraste suave sin líneas negras */
+.wire-chrome {
+  border: none !important;
+  background: #EFE7D2;
+}
+
+.wire-dots i {
+  border: none !important;
+}
+
+.wire-thumb {
+  border-radius: 0 0 12px 12px;
+}
+
+/* Hover limpio sin recuperar sombras de marco */
+.hero-photo-frame:hover,
+.project-card:hover,
+.case-card:hover,
+.wire-card:hover,
+.gallery-card:hover,
+.social-list a:hover {
+  box-shadow: var(--shadow-lg) !important;
+}
+
+.gallery-card.is-highlighted {
+  box-shadow: 0 18px 40px rgba(209, 71, 18, 0.25) !important;
+}
+
+/* Badges, botones, etiquetas, filtros y stickers sin bordes negros ni outline */
+.eyebrow,
+.button,
+.text-link,
+.card-meta,
+.filter-chip,
+.mini-pill,
+.hero-caption,
+.hero-photo-placeholder small,
+.portrait-placeholder small,
+.speech-bubble,
+.feature-copy h2 mark,
+.phone-badge,
+.wire-cta,
+.wire-count,
+.skill-tag,
+.carousel-btn,
+.carousel-counter,
+.carousel-dots,
+.carousel-dot,
+.modal-close,
+.social-list span,
+.case-facts span,
+.mm-tape,
+.mm-tape-checker,
+.mm-stamp,
+.mm-paper-tag,
+.mm-sticky-note,
+.photo-tape,
+.photo-pin,
+.tape,
+.project-card::before,
+.case-card::before,
+.wire-card::before,
+.gallery-card::before,
+.contact-paper::before {
+  border: none !important;
+  outline: none !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+/* Contraste reforzado en elementos interactivos */
+.eyebrow {
+  background: var(--purple-deep);
+  color: var(--yellow);
+}
+
+.button-outline {
+  background-color: #EFE9DA;
+  color: var(--purple-deep);
+}
+
+.button-outline:hover {
+  background: var(--yellow);
+}
+
+.button:hover,
+.text-link:hover,
+.filter-chip:hover,
+.skill-tag:hover {
+  box-shadow: 0 10px 22px rgba(34, 31, 59, 0.16) !important;
+}
+
+.filter-chip {
+  background-color: var(--paper);
+  color: var(--purple-deep);
+}
+
+.filter-chip[aria-pressed="true"] {
+  background: var(--purple-deep);
+  color: var(--yellow);
+  box-shadow: 0 8px 20px rgba(34, 31, 59, 0.22) !important;
+}
+
+.wire-cta {
+  background: var(--purple-deep);
+  color: var(--yellow);
+}
+
+.wire-card:hover .wire-cta {
+  background: var(--orange);
+  color: #FFFFFF;
+}
+
+.card-meta {
+  background: var(--yellow);
+  color: var(--purple-deep);
+}
+
+.carousel-dots {
+  background-color: #F4ECDA;
+}
+
+.carousel-dot {
+  background: #CBC3B0;
+  box-shadow: none !important;
+}
+
+.carousel-dot.is-active {
+  background: var(--orange);
+}
+
+/* Teléfono interactivo: cuerpo limpio sin borde duro ni sombra sólida */
+.phone {
+  border: 8px solid #2D294A !important;
+  box-shadow: 0 24px 48px rgba(34, 31, 59, 0.24) !important;
+}
+
+.phone-card-btn,
+.phone-progress,
+.phone-steps li,
+.swatch,
+.phone-cta-link {
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(34, 31, 59, 0.12) !important;
+}
+
+.phone-tabbar {
+  border-top: 1px solid rgba(34, 31, 59, 0.1);
+}
+
+/* Respetar accesibilidad de foco */
+:focus-visible {
+  outline: 3px solid var(--orange-bright) !important;
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   TIPOGRAFÍA DISPLAY ESTILO SALTY (SIN FAUX-BOLD) + MOCKUPS
+   ========================================================= */
+h1, h2, h3,
+.brand,
+.marquee-track,
+.page-intro h1,
+.hero-copy h1,
+.feature-copy h2,
+.contact-strip h2,
+.case-hero h1,
+.case-section h2,
+.wire-card h3,
+.project-card h3,
+.case-card h3,
+.work-desc-card h3,
+.slide-placeholder strong,
+.modal-caption {
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.page-intro h1 em,
+.hero-copy h1 em,
+.feature-copy h2 em,
+.contact-strip h2 em {
+  font-family: 'Fraunces', var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+}
+
+.work-desc-card {
+  border: none !important;
+  background-color: var(--paper);
+}
+
+/* Alineación limpia del botón de cierre en la card modal */
+.modal-panel {
+  padding: 58px 26px 26px;
+}
+
+.modal-close {
+  top: 14px;
+  right: 20px;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+@media (max-width: 680px) {
+  .modal-panel {
+    padding: 54px 16px 20px;
+  }
+
+  .modal-close {
+    top: 12px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+  }
+}

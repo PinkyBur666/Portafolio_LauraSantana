@@ -1,0 +1,34 @@
+:root {
+  /* Paleta maximalista y táctil con alto contraste */
+  --lavender: #C4C3E3;
+  --lavender-soft: #E5E3F9;
+  --purple: #46436A;
+  --purple-deep: #221F3B;
+  --cream: #FCF8E3;
+  --paper: #FFFDF5;
+  --green: #A3B865;
+  --green-soft: #DAE7B2;
+  --green-deep: #222F0D;
+  --yellow: #FCDD9D;
+  --yellow-soft: #FEEFC7;
+  --orange: #D14712;
+  --orange-bright: #F1642E;
+  --pink-pop: #F4A6C8;
+  --ink: #1C192E;
+  --ink-muted: #423E5E;
+
+  /* Tipografías estilo retro expresivo (inspiradas en Salty Typeface) */
+  --font-display: 'Salty', 'Caprasimo', 'Fraunces', Georgia, serif;
+  --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  /* Escala y bordes estilo fanzine / collage */
+  --container-max: 1380px;
+  --header-height: 86px;
+  --radius: 20px;
+  --border-ink: 3px solid var(--purple-deep);
+  --shadow: 7px 9px 0 var(--purple-deep);
+  --shadow-lg: 11px 13px 0 var(--purple-deep);
+  --shadow-sm: 4px 5px 0 var(--purple-deep);
+  --ease: cubic-bezier(0.2, 0.8, 0.25, 1);
+}

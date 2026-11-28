@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Inicio",
+    "href": "index.html",
+    "page": "home"
+  },
+  {
+    "label": "Sobre mí",
+    "href": "pages/about.html",
+    "page": "about"
+  },
+  {
+    "label": "Casos de estudio",
+    "href": "pages/case-studies.html",
+    "page": "case-studies"
+  },
+  {
+    "label": "Trabajos",
+    "href": "pages/projects.html",
+    "page": "projects"
+  },
+  {
+    "label": "Contacto",
+    "href": "pages/contact.html",
+    "page": "contact"
+  }
+]

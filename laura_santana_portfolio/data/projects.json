@@ -1,0 +1,89 @@
+[
+  {
+    "id": "project-01",
+    "title": "Sitio web de Letz´kola",
+    "category": "UI Design",
+    "year": "2026",
+    "description": "Sistema de interfaz móvil enfocado en ventas de refresco, microinteracciones claras y jerarquía visual accesible.",
+    "artLabel": "UI MOBILE / 01",
+    "featured": true,
+    "images": [
+      {
+        "src": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto1/proyecto1_mobile.png",
+        "label": "01 · Pantalla de inicio",
+        "caption": "Dashboard principal y resumen de metas diarias",
+        "accent": "#C4C3E3"
+      },
+      {
+        "src":"https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto1/proyecto1_mobile2.png",
+        "label": "02 · Onboarding",
+        "caption": "Flujo inicial de personalización paso a paso",
+        "accent": "#FCDD9D"
+      },
+      {
+        "src": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto1/proyecto1_mobile3.png",
+        "label": "03 · Componentes UI",
+        "caption": "Botones, tarjetas y estados interactivos",
+        "accent": "#DCE6B8"
+      }
+    ]
+  },
+  {
+    "id": "project-02",
+    "title": "Sitio web de estrategia de diseño",
+    "category": "UX Research",
+    "year": "2026",
+    "description": "Appy ayuda a las empresas emergentes a crear productos digitales que se destacan al basarlos de principio a fin en estrategia, narración de historias y valores humanos.",
+    "artLabel": "UX FLOW / 02",
+    "featured": true,
+    "images": [
+      {
+        "src": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto2/proyecto2.1.png",
+        "label": "01 · Mapa de empatía",
+        "caption": "Síntesis de hallazgos con estudiantes universitarios",
+        "accent": "#FCDD9D"
+      },
+      {
+        "src":"https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto2/proyecto2.2.png",
+        "label": "02 · User Flow",
+        "caption": "Reducción de pasos en la inscripción a cursos",
+        "accent": "#C4C3E3"
+      },
+      {
+        "src":"https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto2/proyecto2.3.png",
+        "label": "03 · Wireframes",
+        "caption": "Iteración de baja y media fidelidad",
+        "accent": "#DCE6B8"
+      }
+    ]
+  },
+  {
+    "id": "project-03",
+    "title": "Prototipo de boutique de gama alta",
+    "category": "Prototipado",
+    "year": "2026",
+    "description": "Prototipo interactivo de alta fidelidad con transiciones fluidas.",
+    "artLabel": "PROTOTYPE / 03",
+    "featured": true,
+    "images": [
+      {
+        "src": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto3/proyecto3.1.png",
+        "label": "01 · Exploración",
+        "caption": "Búsqueda con filtros rápidos y etiquetas claras",
+        "accent": "#DCE6B8"
+      },
+      {
+        "src": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto3/proyecto3.2.png",
+        "label": "02 · Selección de fecha",
+        "caption": "Calendario interactivo y disponibilidad en vivo",
+        "accent": "#C4C3E3"
+      },
+      {
+        "src":"https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/proyecto3/proyecto3.3.png",
+        "label": "03 · Resumen de reserva",
+        "caption": "Confirmación transparente sin pasos ocultos",
+        "accent": "#FCDD9D"
+      }
+    ]
+  }
+]

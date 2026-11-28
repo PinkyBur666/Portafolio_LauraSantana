@@ -1,0 +1,27 @@
+{
+  "name": "Laura Guadalupe Santana Escobar",
+  "experience": [
+    {
+      "period": "FORMACIÓN ACTUAL",
+      "title": "Artes Digitales / Diseño UI/UX",
+      "description": "Formación académica enfocada en diseño de interfaces, experiencia de usuario y productos digitales."
+    },
+    {
+      "period": "PROYECTOS ACADÉMICOS Y PERSONALES",
+      "title": "Diseño de interfaces y prototipado",
+      "description": "Investigación con usuarios, arquitectura de información, wireframing, diseño web y prototipos interactivos."
+    }
+  ],
+  "skills": [
+    "UI Design",
+    "UX Research",
+    "Wireframing",
+    "Prototipado",
+    "Diseño Web",
+    "Design Systems",
+    "Figma",
+    "Arquitectura de información",
+    "HTML & CSS",
+    "JavaScript"
+  ]
+}

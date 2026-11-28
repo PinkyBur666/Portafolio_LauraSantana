@@ -1,0 +1,66 @@
+[
+  {
+    "id": "case-01",
+    "title": "Experiencia digital — Caso destacado",
+    "category": "UI/UX",
+    "year": "2026",
+    "shortDescription": "Un caso de estudio de muestra para documentar el problema, la investigación, las decisiones de interfaz y el resultado.",
+    "artLabel": "CASE STUDY / 01",
+    "featured": true,
+    "tools": [
+      "Figma",
+      "UX Research",
+      "UI Design",
+      "Prototyping"
+    ],
+    "sections": [
+      {
+        "title": "Contexto y problema",
+        "body": "Describe aquí el contexto del proyecto, a quién está dirigido y cuál fue la necesidad que dio origen al trabajo. Este contenido es provisional."
+      },
+      {
+        "title": "Investigación y hallazgos",
+        "body": "Documenta los métodos utilizados, los patrones encontrados y las oportunidades de diseño identificadas."
+      },
+      {
+        "title": "Estructura y exploración",
+        "body": "Explica la arquitectura de información, los flujos principales y las iteraciones de wireframes."
+      },
+      {
+        "title": "Diseño de interfaz",
+        "body": "Presenta el sistema visual, las decisiones de tipografía, color, componentes y comportamiento responsive."
+      },
+      {
+        "title": "Resultado y reflexión",
+        "body": "Añade pantallas finales, enlace al prototipo y aprendizajes. Sustituye este texto por resultados reales del proyecto."
+      }
+    ]
+  },
+  {
+    "id": "case-02",
+    "title": "Rediseño de una experiencia",
+    "category": "UX Design",
+    "year": "2026",
+    "shortDescription": "Ejemplo de estructura para presentar un proceso de análisis y mejora de una interfaz existente.",
+    "artLabel": "REDESIGN / 02",
+    "tools": [
+      "Auditoría UX",
+      "Wireframes",
+      "Figma"
+    ],
+    "sections": [
+      {
+        "title": "Auditoría inicial",
+        "body": "Describe los problemas de usabilidad, navegación y jerarquía visual detectados."
+      },
+      {
+        "title": "Propuesta de mejora",
+        "body": "Explica las decisiones de diseño y cómo responden a las necesidades de los usuarios."
+      },
+      {
+        "title": "Prototipo y validación",
+        "body": "Añade el prototipo, las pruebas realizadas y los aprendizajes obtenidos."
+      }
+    ]
+  }
+]

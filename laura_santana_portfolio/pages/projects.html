@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trabajos UI/UX — Laura Santana">
+  <title>Trabajos — Laura Santana</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/pages/projects.css">
+  <script type="module" src="../js/pages/projects.js"></script>
+  <link rel="stylesheet" href="../css/clean-contrast.css">
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="page-shell projects-page">
+    <header class="page-intro">
+      <img class="mm-sticker projects-intro-flower mm-float" style="--r: -10deg" src="../assets/icons/flower-sticker.svg" alt="" width="76" height="76">
+      <span class="mm-sticker mm-tape projects-intro-tape" aria-hidden="true"></span>
+      <span class="eyebrow">✦ SELECCIÓN DE TRABAJOS</span>
+      <h1>Diseños <em>realizados</em></h1>
+      <p>Una colección de interfaces, flujos de experiencia, prototipos interactivos y diseño web.</p>
+    </header>
+
+    <div id="project-filters" class="filter-bar" aria-label="Filtrar trabajos por especialidad UI/UX"></div>
+    <div id="project-gallery" class="project-gallery" aria-live="polite"></div>
+  </main>
+
+  <div id="image-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Vista ampliada del trabajo">
+      <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <div class="modal-caption"></div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+</body>
+</html>

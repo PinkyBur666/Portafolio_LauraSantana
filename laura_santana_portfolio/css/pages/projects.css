@@ -1,0 +1,429 @@
+.projects-intro-tape {
+  top: -18px;
+  right: 8%;
+  transform: rotate(14deg);
+}
+
+.projects-intro-flower {
+  top: -26px;
+  left: -24px;
+}
+
+/* Galería de mockups de celular + tarjeta compacta de descripción debajo */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px 34px;
+  align-items: start;
+}
+
+.phone-work-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  transition: transform 0.28s var(--ease);
+}
+
+.phone-work-item:hover {
+  transform: translateY(-6px);
+}
+
+/* Mockup Android estándar */
+.work-phone {
+  position: relative;
+  width: 100%;
+  max-width: 296px;
+  padding: 9px;
+  border-radius: 34px;
+  background: linear-gradient(155deg, #353059 0%, #1F1C36 100%);
+  box-shadow: 0 24px 48px rgba(34, 31, 59, 0.24), 0 6px 14px rgba(34, 31, 59, 0.12);
+  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+/* Botones laterales estilo Android (volumen y encendido en el lado derecho) */
+.work-phone::before,
+.work-phone::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  left: auto;
+  width: 3.5px;
+  background: #221F3B;
+  border-radius: 0 4px 4px 0;
+  box-shadow: none;
+}
+
+.work-phone::before {
+  top: 112px;
+  height: 58px;
+}
+
+.work-phone::after {
+  top: 186px;
+  height: 36px;
+}
+
+.phone-work-item:hover .work-phone {
+  box-shadow: 0 30px 58px rgba(34, 31, 59, 0.3), 0 8px 18px rgba(34, 31, 59, 0.14);
+}
+
+.phone-work-item.is-highlighted .work-phone {
+  box-shadow: 0 0 0 4px var(--orange-bright), 0 26px 52px rgba(209, 71, 18, 0.28);
+}
+
+.work-phone-screen {
+  background: var(--paper);
+  border-radius: 26px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.work-phone-bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 10px 16px 8px;
+  background: var(--paper);
+  color: var(--purple-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.work-phone-time {
+  justify-self: start;
+}
+
+/* Cámara frontal punch-hole estilo Android */
+.work-phone-notch {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #171528;
+  box-shadow: inset 0 0 0 2px #2E2A4D;
+  justify-self: center;
+}
+
+.work-phone-signal {
+  justify-self: end;
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+}
+
+.work-phone-footer {
+  display: flex;
+  justify-content: center;
+  padding: 7px 0 9px;
+  background: #F4ECDA;
+}
+
+.work-phone-homebar {
+  width: 88px;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(34, 31, 59, 0.28);
+}
+
+/* Carrusel dentro de la pantalla del celular */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  background: var(--lavender-soft);
+}
+
+.phone-carousel {
+  border-radius: 0;
+}
+
+/* Pantalla alargada proporción Android estándar (~9:20) */
+.phone-carousel .carousel-stage {
+  height: 545px;
+  position: relative;
+  cursor: zoom-in;
+}
+
+.carousel-slide {
+  display: none;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  background-color: var(--slide-bg, var(--lavender-soft));
+  background-image:
+    url('../../assets/textures/halftone-dots.svg'),
+    url('../../assets/textures/paper-grain.svg');
+  position: relative;
+}
+
+.carousel-slide.is-active {
+  display: grid;
+  animation: slide-fade 0.26s var(--ease);
+}
+
+@keyframes slide-fade {
+  from { opacity: 0.35; transform: scale(0.985); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.slide-placeholder {
+  text-align: center;
+  padding: 24px 36px;
+  color: var(--purple-deep);
+}
+
+.slide-chip {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--purple-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.slide-placeholder strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.32rem;
+  line-height: 1.18;
+  margin-bottom: 8px;
+}
+
+.slide-placeholder span:not(.slide-chip) {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(250, 213, 130, 0.95);
+  color: var(--purple-deep);
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(34, 31, 59, 0.2);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.carousel-btn:hover {
+  background: var(--orange);
+  color: #fff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-prev { left: 10px; }
+.carousel-next { right: 10px; }
+
+.carousel-counter {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  background: rgba(34, 31, 59, 0.88);
+  color: var(--yellow);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 99px;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px 4px;
+  background-color: #F4ECDA;
+}
+
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  background: #CBC3B0;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, width 0.2s;
+}
+
+.carousel-dot.is-active {
+  background: var(--orange);
+  width: 22px;
+  border-radius: 99px;
+}
+
+/* Pequeña card de descripción debajo de cada celular */
+.work-desc-card {
+  width: 100%;
+  max-width: 320px;
+  background-color: var(--paper);
+  background-image: url('../../assets/textures/cream-paper.png');
+  border-radius: 20px;
+  padding: 16px 18px 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: box-shadow 0.25s var(--ease);
+}
+
+.phone-work-item:hover .work-desc-card {
+  box-shadow: var(--shadow-lg);
+}
+
+.work-desc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.work-slide-badge {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+  background: #EFE7D2;
+  padding: 3px 10px;
+  border-radius: 99px;
+}
+
+.work-desc-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  margin: 2px 0 0;
+  font-size: 1.24rem;
+  line-height: 1.2;
+  color: var(--purple-deep);
+}
+
+.work-desc-card p {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--ink-muted);
+}
+
+.gallery-expand {
+  align-self: flex-start;
+  padding: 8px 15px;
+  font-size: 0.86rem;
+}
+
+/* Layout del pop-up con mockup Android + información */
+.modal-layout {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.modal-phone-col {
+  display: flex;
+  justify-content: center;
+}
+
+.modal-phone {
+  width: 300px;
+  max-width: 100%;
+}
+
+.modal-carousel {
+  border-radius: 0;
+}
+
+.modal-carousel .carousel-stage {
+  height: clamp(470px, 64vh, 575px);
+  cursor: default;
+}
+
+.modal-carousel .carousel-btn {
+  width: 36px;
+  height: 36px;
+  font-size: 1.25rem;
+}
+
+.modal-carousel .carousel-dots {
+  padding: 10px 12px 4px;
+}
+
+.modal-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-info-col .modal-caption {
+  padding: 4px 0 0;
+}
+
+.modal-info-col .modal-desc {
+  padding: 0;
+}
+
+.modal-hint {
+  margin: 6px 0 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  opacity: 0.85;
+}
+
+@media (max-width: 760px) {
+  .modal-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .modal-phone {
+    width: min(296px, 82vw);
+  }
+  .modal-carousel .carousel-stage {
+    height: clamp(430px, 58vh, 530px);
+  }
+}
+
+@media (max-width: 1080px) {
+  .project-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 42px 26px;
+  }
+}
+
+@media (max-width: 680px) {
+  .project-gallery {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .work-phone {
+    max-width: 296px;
+  }
+  .work-desc-card {
+    max-width: 330px;
+  }
+  .projects-intro-tape,
+  .projects-intro-flower {
+    display: none;
+  }
+}

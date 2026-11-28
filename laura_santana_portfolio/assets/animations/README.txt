@@ -1,0 +1,1 @@
+Carpeta preparada para incorporar SVG animados originales. Las microinteracciones iniciales están implementadas con CSS y JavaScript.

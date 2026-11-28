@@ -1,0 +1,134 @@
+.case-hero {
+  background-color: var(--lavender-soft);
+  background-image:
+    url('../../assets/textures/halftone-dots.svg'),
+    url('../../assets/textures/lavender-riso.png');
+  border: var(--border-ink);
+  padding: clamp(36px, 5vw, 76px);
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 10px 12px 0 var(--purple-deep);
+}
+
+.case-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.5vw, 5.2rem);
+  line-height: 0.98;
+  color: var(--purple-deep);
+  max-width: 880px;
+  margin: 14px 0 20px;
+}
+
+.case-hero p {
+  max-width: 720px;
+  font-size: 1.18rem;
+  color: var(--ink-muted);
+}
+
+.case-cover {
+  margin-top: 34px;
+  height: clamp(260px, 38vw, 520px);
+  background-color: var(--yellow);
+  background-image: url('../../assets/textures/yellow-paper.png');
+  border: var(--border-ink);
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  box-shadow: 7px 9px 0 var(--purple-deep);
+}
+
+.case-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-section {
+  max-width: 920px;
+  margin: 56px auto;
+  background-color: var(--paper);
+  background-image: url('../../assets/textures/cream-paper.png');
+  border: var(--border-ink);
+  border-radius: 22px;
+  padding: clamp(28px, 4vw, 44px);
+  box-shadow: 8px 10px 0 var(--purple-deep);
+}
+
+.case-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  color: var(--purple-deep);
+  margin: 14px 0 14px;
+}
+
+.case-section p {
+  max-width: 800px;
+  font-size: 1.12rem;
+  color: var(--ink-muted);
+}
+
+.case-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.case-gallery img {
+  width: 100%;
+  border-radius: 14px;
+  border: 2.5px solid var(--purple-deep);
+  background: var(--lavender-soft);
+}
+
+.case-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.case-facts span {
+  background: var(--paper);
+  color: var(--purple-deep);
+  border: 2.5px solid var(--purple-deep);
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  box-shadow: 3px 4px 0 var(--purple-deep);
+}
+
+.case-next {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--green-soft);
+  background-image:
+    url('../../assets/textures/halftone-dots.svg'),
+    url('../../assets/textures/green-riso.png');
+  border: var(--border-ink);
+  box-shadow: 9px 11px 0 var(--purple-deep);
+  padding: 34px 38px;
+  border-radius: 22px;
+  margin-top: 72px;
+}
+
+.case-next h2 {
+  font-family: var(--font-display);
+  color: var(--purple-deep);
+  margin: 10px 0 0;
+}
+
+@media (max-width: 650px) {
+  .case-gallery {
+    grid-template-columns: 1fr;
+  }
+  .case-next {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+}
