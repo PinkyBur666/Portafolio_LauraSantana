@@ -12,8 +12,16 @@
 }
 
 .case-image {
-  height: 340px;
+  height: auto;
   background: var(--lavender);
+  overflow: hidden;
+  position: relative;
+}
+
+.case-image img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .case-image::after {
@@ -37,8 +45,5 @@
 @media (max-width: 720px) {
   .case-grid {
     grid-template-columns: 1fr;
-  }
-  .case-image {
-    height: 240px;
   }
 }

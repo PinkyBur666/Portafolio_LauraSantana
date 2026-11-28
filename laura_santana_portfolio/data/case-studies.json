@@ -1,10 +1,11 @@
 [
   {
     "id": "case-01",
-    "title": "Experiencia digital — Caso destacado",
+    "title": "Florería Loto — Caso destacado",
     "category": "UI/UX",
     "year": "2026",
-    "shortDescription": "Un caso de estudio de muestra para documentar el problema, la investigación, las decisiones de interfaz y el resultado.",
+    "shortDescription": "Diseño de una tienda digital de flores con entrega a domicilio en Guadalajara.",
+    "image": "https://oqblvuxtakbwzakjkojp.supabase.co/storage/v1/object/public/proyectos/casoDeEstudio/wireframes_floreria.jpg",
     "artLabel": "CASE STUDY / 01",
     "featured": true,
     "tools": [
@@ -16,50 +17,23 @@
     "sections": [
       {
         "title": "Contexto y problema",
-        "body": "Describe aquí el contexto del proyecto, a quién está dirigido y cuál fue la necesidad que dio origen al trabajo. Este contenido es provisional."
+        "body": "Diseño de una florería digital dirigida a jóvenes adultos de Guadalajara, que busca modernizar la experiencia de compra de flores mediante una identidad visual atractiva y entregas a domicilio."
       },
       {
         "title": "Investigación y hallazgos",
-        "body": "Documenta los métodos utilizados, los patrones encontrados y las oportunidades de diseño identificadas."
+        "body": "Se analizaron florerías y plataformas de delivery para identificar necesidades de los usuarios, destacando la facilidad de compra, personalización y entregas confiables."
       },
       {
         "title": "Estructura y exploración",
-        "body": "Explica la arquitectura de información, los flujos principales y las iteraciones de wireframes."
+        "body": "Se definió una arquitectura mobile-first con una landing page, catálogo independiente y flujos de compra, personalización, pago y seguimiento de pedidos."
       },
       {
         "title": "Diseño de interfaz",
-        "body": "Presenta el sistema visual, las decisiones de tipografía, color, componentes y comportamiento responsive."
+        "body": "Se desarrolló una identidad visual cute y juvenil mediante colores pastel, tipografía amigable, componentes accesibles y una interfaz responsive."
       },
       {
         "title": "Resultado y reflexión",
-        "body": "Añade pantallas finales, enlace al prototipo y aprendizajes. Sustituye este texto por resultados reales del proyecto."
-      }
-    ]
-  },
-  {
-    "id": "case-02",
-    "title": "Rediseño de una experiencia",
-    "category": "UX Design",
-    "year": "2026",
-    "shortDescription": "Ejemplo de estructura para presentar un proceso de análisis y mejora de una interfaz existente.",
-    "artLabel": "REDESIGN / 02",
-    "tools": [
-      "Auditoría UX",
-      "Wireframes",
-      "Figma"
-    ],
-    "sections": [
-      {
-        "title": "Auditoría inicial",
-        "body": "Describe los problemas de usabilidad, navegación y jerarquía visual detectados."
-      },
-      {
-        "title": "Propuesta de mejora",
-        "body": "Explica las decisiones de diseño y cómo responden a las necesidades de los usuarios."
-      },
-      {
-        "title": "Prototipo y validación",
-        "body": "Añade el prototipo, las pruebas realizadas y los aprendizajes obtenidos."
+        "body": "Se diseñó una tienda digital que combina personalidad visual y funcionalidad para facilitar la compra y entrega de arreglos florales."
       }
     ]
   }
