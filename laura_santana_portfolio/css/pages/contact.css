@@ -1,3 +1,68 @@
+/* Navbar */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--paper);
+  background-image: url('../../assets/textures/cream-paper.png');
+  border-bottom: var(--border-ink);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px clamp(20px, 4vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--purple-deep);
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--purple-deep);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.site-nav a:hover {
+  color: var(--orange);
+  background: var(--lavender-soft);
+}
+
+.site-nav a[aria-current='page'] {
+  background: var(--purple-deep);
+  color: var(--yellow);
+  border-color: var(--purple-deep);
+  box-shadow: 3px 3px 0 var(--orange-bright);
+}
+
+/* Página de contacto */
 .contact-page {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
@@ -111,9 +176,93 @@
   margin-top: 14px;
 }
 
+/* Formulario de contacto Web3Forms */
+.contact-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field span {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--purple-deep);
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2.5px solid var(--purple-deep);
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+  box-shadow: 4px 4px 0 var(--purple-deep);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* Honeypot oculto para bots */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Estados de feedback */
+.copy-feedback[data-state='success'] {
+  color: #1b6b3a;
+}
+
+.copy-feedback[data-state='error'] {
+  color: #b42318;
+}
+
+.contact-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
 @media (max-width: 780px) {
   .contact-page {
     grid-template-columns: 1fr;
     gap: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    justify-content: center;
+  }
+  .site-nav {
+    justify-content: center;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
   }
 }

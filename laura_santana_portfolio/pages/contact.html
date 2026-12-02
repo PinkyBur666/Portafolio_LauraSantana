@@ -1,2 +1,87 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Contacto — Laura Santana"><title>Contacto — Laura Santana</title><link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/pages/contact.css"><script type="module" src="../js/pages/contact.js"></script>  <link rel="stylesheet" href="../css/clean-contrast.css">
-</head><body data-page="contact"><a class="skip-link" href="#main">Saltar al contenido</a><div id="site-header"></div><main id="main" class="page-shell contact-page"><section class="contact-paper"><span class="eyebrow">SIGAMOS LA CONVERSACIÓN</span><h1>¿Hacemos<br><em>contacto?</em></h1><p>¿Tienes un proyecto, una colaboración o simplemente quieres saludar? Me encantará leerte.</p><div class="contact-actions"><a class="button button-primary" href="mailto:hola@laurasantana.design">Enviar un correo ↗</a><button id="copy-email" class="button button-outline" type="button" data-email="hola@laurasantana.design">Copiar correo ⧉</button></div><p id="copy-feedback" class="copy-feedback" aria-live="polite"></p></section><section class="social-list"><a href="https://www.behance.net/" target="_blank" rel="noreferrer"><span>Be</span> Behance ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>in</span> LinkedIn ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span>◎</span> Instagram ↗</a></section></main><div id="site-footer"></div></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacto — Laura Santana">
+  <title>Contacto — Laura Santana</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/pages/contact.css">
+  <link rel="stylesheet" href="../css/clean-contrast.css">
+  <script type="module" src="../js/pages/contact.js"></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div id="site-header">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../index.html">Laura Santana</a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a>
+          <a href="work.html">Trabajos</a>
+          <a href="case-studies.html">Casos de estudio</a>
+          <a href="about.html">Sobre mí</a>
+          <a href="contact.html" aria-current="page">Contacto</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <main id="main" class="page-shell contact-page">
+    <section class="contact-paper">
+      <span class="eyebrow">SIGAMOS LA CONVERSACIÓN</span>
+      <h1>¿Hacemos<br><em>contacto?</em></h1>
+      <p>¿Tienes un proyecto, una colaboración o simplemente quieres saludar? Me encantará leerte.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <!-- Honeypot anti-spam (invisible para humanos) -->
+        <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="form-row">
+          <label class="form-field">
+            <span>Nombre *</span>
+            <input type="text" name="name" required autocomplete="name" placeholder="Tu nombre">
+          </label>
+
+          <label class="form-field">
+            <span>Correo electrónico *</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="tu@correo.com">
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Asunto</span>
+          <input type="text" name="subject" placeholder="Proyecto UI/UX, colaboración, consulta...">
+        </label>
+
+        <label class="form-field">
+          <span>Mensaje *</span>
+          <textarea name="message" rows="4" required minlength="10" placeholder="Cuéntame sobre tu idea o proyecto..."></textarea>
+        </label>
+
+        <!-- hCaptcha gratuito gestionado por Web3Forms -->
+        <div class="h-captcha" data-captcha="true"></div>
+
+        <div class="contact-actions">
+          <button id="submit-btn" class="button button-primary" type="submit">Enviar mensaje ↗</button>
+          <button id="copy-email" class="button button-outline" type="button" data-email="hola@laurasantana.design">Copiar correo ⧉</button>
+        </div>
+
+        <p id="form-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="social-list">
+      <a href="https://www.behance.net/" target="_blank" rel="noreferrer"><span>Be</span> Behance ↗</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>in</span> LinkedIn ↗</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span>◎</span> Instagram ↗</a>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Script oficial de Web3Forms para habilitar hCaptcha en el plan gratuito -->
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+</body>
+</html>
