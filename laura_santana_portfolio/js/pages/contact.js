@@ -1,7 +1,5 @@
 import { initLayout } from '../components/init.js';
-import { submitWeb3Form } from '../services/web3forms.js';
-
-await initLayout();
+import { submitWeb3Form } from './services.js';
 
 const form = document.querySelector('#contact-form');
 const submitBtn = document.querySelector('#submit-btn');
@@ -9,6 +7,7 @@ const feedback = document.querySelector('#form-feedback');
 const copyBtn = document.querySelector('#copy-email');
 
 function setFeedback(message, type = '') {
+  if (!feedback) return;
   feedback.textContent = message;
   feedback.dataset.state = type;
 }
@@ -43,7 +42,6 @@ form?.addEventListener('submit', async (event) => {
   if (result.ok) {
     setFeedback(result.message, 'success');
     form.reset();
-    // Reinicia el widget de hCaptcha si está cargado
     if (window.hcaptcha) {
       window.hcaptcha.reset();
     }
@@ -54,3 +52,10 @@ form?.addEventListener('submit', async (event) => {
   submitBtn.disabled = false;
   submitBtn.textContent = originalLabel;
 });
+
+// Cargar layout (navbar y footer)
+try {
+  await initLayout();
+} catch (error) {
+  console.warn('No se pudo inicializar el layout dinámico:', error);
+}

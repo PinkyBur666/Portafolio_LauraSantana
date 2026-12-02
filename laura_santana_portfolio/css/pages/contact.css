@@ -1,67 +1,3 @@
-/* Navbar */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background-color: var(--paper);
-  background-image: url('../../assets/textures/cream-paper.png');
-  border-bottom: var(--border-ink);
-}
-
-.header-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 16px clamp(20px, 4vw, 40px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--purple-deep);
-  text-decoration: none;
-}
-
-.site-nav {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.site-nav a {
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: var(--purple-deep);
-  text-decoration: none;
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: 2px solid transparent;
-  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
-}
-
-.site-nav a:hover {
-  color: var(--orange);
-  background: var(--lavender-soft);
-}
-
-.site-nav a[aria-current='page'] {
-  background: var(--purple-deep);
-  color: var(--yellow);
-  border-color: var(--purple-deep);
-  box-shadow: 3px 3px 0 var(--orange-bright);
-}
-
 /* Página de contacto */
 .contact-page {
   display: grid;
@@ -256,12 +192,6 @@
 }
 
 @media (max-width: 640px) {
-  .header-inner {
-    justify-content: center;
-  }
-  .site-nav {
-    justify-content: center;
-  }
   .form-row {
     grid-template-columns: 1fr;
   }
